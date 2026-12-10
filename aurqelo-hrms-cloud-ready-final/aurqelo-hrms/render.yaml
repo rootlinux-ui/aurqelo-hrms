@@ -1,8 +1,10 @@
+
 services:
   - type: web
     name: aurqelo-hrms
     runtime: docker
     plan: free
+    rootDir: aurqelo-hrms-cloud-ready-final/aurqelo-hrms
     healthCheckPath: /api/health
     envVars:
       - key: DATABASE_URL
