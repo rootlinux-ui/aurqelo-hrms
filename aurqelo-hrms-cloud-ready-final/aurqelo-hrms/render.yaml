@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: aurqelo-hrms
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: PORT
+        value: "10000"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATA_KEY
+        generateValue: true
+      - key: ALLOW_SIGNUP
+        value: "true"
